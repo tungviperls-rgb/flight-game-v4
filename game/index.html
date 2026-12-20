@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Valley Airways — a sunset flight game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Ember Valley Airways flight game"></canvas>
+  <section id="briefing" aria-label="How to fly">
+    <h1>EMBER VALLEY AIRWAYS</h1>
+    <p class="tag">Thread the glowing rings over the river valley at sunset, then bring her home to Runway 36 before the fuel runs dry.</p>
+    <ul>
+      <li><b>Mouse</b> steer &nbsp;·&nbsp; <b>Wheel / Shift / Ctrl</b> throttle</li>
+      <li><b>A D</b> bank &nbsp;·&nbsp; <b>W S</b> climb / descend &nbsp;·&nbsp; <b>Space</b> air brake</li>
+      <li><b>G</b> landing gear &nbsp;·&nbsp; <b>F</b> flaps &nbsp;·&nbsp; <b>C</b> chase / cockpit camera</li>
+      <li><b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart sortie &nbsp;·&nbsp; <b>M</b> sound</li>
+    </ul>
+    <button id="takeoff" type="button">Take off into the sunset</button>
+    <p class="fine">Five rings, one valley, one tank of fuel. Gentle hands on final approach — the runway lights are already on.</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
